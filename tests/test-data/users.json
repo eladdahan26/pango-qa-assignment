@@ -1,0 +1,17 @@
+{
+    "validUser": [
+        {
+        "username": "admin",
+        "password": "password"
+        }
+   ],
+   "car": [
+        {
+        "car_plate": "75878599",
+        "vehicle_type_id": 1,
+        "slot": "A1",
+        "image": "(binary)",
+        "submit": "Start Parking"
+        }
+   ]
+}
